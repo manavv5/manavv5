@@ -97,6 +97,8 @@ APPROACH    Learn → Build → Simulate → Debug → Document
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manavv5&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&langs_count=6" alt="Most-used languages for manavv5" />
 </div>
 
+![Profile Views](https://komarev.com)
+
 ## `06 / connect`
 
 I'm always happy to connect with people who enjoy **digital design, FPGA development, embedded systems, and learning by building**.
