@@ -4,9 +4,9 @@
 <rect x=".5" y=".5" width="494" height="164" rx="10" fill="#0D1117" stroke="#30363D"/>
 <text x="22" y="31" fill="#00D9FF" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">GitHub Stats</text>
 <path d="M22 45H473" stroke="#30363D"/>
-<g transform="translate(25,0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">${profile.public_repos}</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">PUBLIC REPOS</text></g>
-<g transform="translate(141,0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">${stars}</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">STARS</text></g>
-<g transform="translate(257,0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">${forks}</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">FORKS</text></g>
-<g transform="translate(373,0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">${profile.followers}</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">FOLLOWERS</text></g>
+<g transform="translate(25,0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">7</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">PUBLIC REPOS</text></g>
+<g transform="translate(141,0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">0</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">STARS</text></g>
+<g transform="translate(257,0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">0</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">FORKS</text></g>
+<g transform="translate(373,0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">0</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">FOLLOWERS</text></g>
 <text x="22" y="146" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10">Refreshed daily from public GitHub data · 2026-12-06</text>
 </svg>
