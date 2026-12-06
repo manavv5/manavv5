@@ -42,10 +42,10 @@ const stats = `<?xml version="1.0" encoding="UTF-8"?>
 <text x="22" y="31" fill="#00D9FF" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">GitHub Stats</text>
 <path d="M22 45H473" stroke="#30363D"/>
 ${[
-  ["${profile.public_repos}", "PUBLIC REPOS"],
-  ["${stars}", "STARS"],
-  ["${forks}", "FORKS"],
-  ["${profile.followers}", "FOLLOWERS"],
+  [profile.public_repos, "PUBLIC REPOS"],
+  [stars, "STARS"],
+  [forks, "FORKS"],
+  [profile.followers, "FOLLOWERS"],
 ].map(([value, label], index) => `<g transform="translate(${25 + index * 116},0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">${value}</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">${label}</text></g>`).join("\n")}
 <text x="22" y="146" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10">Refreshed daily from public GitHub data · ${now}</text>
 </svg>`;
@@ -60,7 +60,7 @@ const totalBytes = [...languageTotals.values()].reduce((sum, bytes) => sum + byt
 const topLanguages = [...languageTotals.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5);
 const rows = topLanguages.map(([name, bytes], index) => {
   const percent = totalBytes ? (bytes / totalBytes) * 100 : 0;
-  const y = 68 + index * 19;
+  const y = 64 + index * 16;
   const color = colors[name] || fallbackColors[index % fallbackColors.length];
   return `<g><circle cx="28" cy="${y - 3}" r="4" fill="${color}"/><text x="42" y="${y}" fill="#C9D1D9" font-family="Segoe UI,Arial,sans-serif" font-size="11">${escapeXml(name)}</text><rect x="150" y="${y - 10}" width="250" height="7" rx="3.5" fill="#21262D"/><rect x="150" y="${y - 10}" width="${Math.max(2, 250 * percent / 100)}" height="7" rx="3.5" fill="${color}"/><text x="458" y="${y}" text-anchor="end" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10">${percent.toFixed(1)}%</text></g>`;
 }).join("\n");
