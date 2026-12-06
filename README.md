@@ -93,8 +93,8 @@ APPROACH    Learn → Build → Simulate → Debug → Document
 ## `05 / github_activity`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=manavv5&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github&cache_seconds=86400" alt="GitHub statistics for manavv5" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manavv5&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&langs_count=6&cache_seconds=86400" alt="Most-used languages for manavv5" />
+  <img height="165" src="./assets/github-stats.svg" alt="GitHub statistics for manavv5" />
+  <img height="165" src="./assets/top-languages.svg" alt="Most-used languages for manavv5" />
 </div>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=manavv5&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS)
