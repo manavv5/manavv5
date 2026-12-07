@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="165" viewBox="0 0 495 165" role="img" aria-labelledby="title desc">
-<title id="title">GitHub stats for manavv5</title><desc id="desc">Public repositories, stars, forks, and followers. Updated 2026-12-06.</desc>
+<title id="title">GitHub stats for manavv5</title><desc id="desc">Public repositories, stars, forks, and followers. Updated 2026-12-07.</desc>
 <rect x=".5" y=".5" width="494" height="164" rx="10" fill="#0D1117" stroke="#30363D"/>
 <text x="22" y="31" fill="#00D9FF" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">GitHub Stats</text>
 <path d="M22 45H473" stroke="#30363D"/>
@@ -8,5 +8,5 @@
 <g transform="translate(141,0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">0</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">STARS</text></g>
 <g transform="translate(257,0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">0</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">FORKS</text></g>
 <g transform="translate(373,0)"><text x="0" y="88" fill="#F0F6FC" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">0</text><text x="0" y="110" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing=".7">FOLLOWERS</text></g>
-<text x="22" y="146" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10">Refreshed daily from public GitHub data · 2026-12-06</text>
+<text x="22" y="146" fill="#8B949E" font-family="Segoe UI,Arial,sans-serif" font-size="10">Refreshed daily from public GitHub data · 2026-12-07</text>
 </svg>
