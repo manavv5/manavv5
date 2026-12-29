@@ -1,0 +1,44 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Manav Sharma — Digital Design and RTL</title>
+  <desc id="desc">A dark, understated technical banner with circuit-inspired traces and a restrained teal accent.</desc>
+  <defs>
+    <linearGradient id="bg" x1="45" y1="10" x2="1160" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="0.58" stop-color="#101D2B"/>
+      <stop offset="1" stop-color="#0A1720"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7DD3C7"/>
+      <stop offset="1" stop-color="#5AA6C8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 86) rotate(90) scale(205 320)">
+      <stop stop-color="#3B9A91" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#3B9A91" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#A7C8D1" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#glow)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+  <g opacity="0.58" stroke="#73BDB6" stroke-width="1.35">
+    <path d="M760 44H875V84H955V54H1114"/>
+    <path d="M805 96H916V130H1028V102H1172"/>
+    <path d="M750 168H860V143H945V188H1090V157H1180"/>
+    <path d="M850 226H930V205H1036V235H1146"/>
+    <path d="M1000 22V54M1080 84V102M945 188V214M1114 54V32"/>
+  </g>
+  <g fill="#8ED5CB">
+    <circle cx="875" cy="44" r="3"/><circle cx="955" cy="84" r="3"/><circle cx="1114" cy="54" r="3"/>
+    <circle cx="916" cy="96" r="3"/><circle cx="1028" cy="130" r="3"/><circle cx="1172" cy="102" r="3"/>
+    <circle cx="860" cy="168" r="3"/><circle cx="945" cy="143" r="3"/><circle cx="1090" cy="188" r="3"/>
+    <circle cx="930" cy="226" r="3"/><circle cx="1036" cy="205" r="3"/><circle cx="1146" cy="235" r="3"/>
+  </g>
+  <rect x="64" y="52" width="4" height="164" rx="2" fill="url(#accent)"/>
+  <text x="92" y="111" fill="#F1F5F6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="650" letter-spacing="1.2">MANAV SHARMA</text>
+  <text x="94" y="151" fill="#AFC4CB" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="2.2">ECE UNDERGRADUATE  /  IIIT NAGPUR</text>
+  <path d="M94 177H420" stroke="#4F8E8C" stroke-width="1.2"/>
+  <text x="94" y="207" fill="#8ED5CB" font-family="JetBrains Mono, Consolas, monospace" font-size="15" letter-spacing="1.1">DIGITAL DESIGN  ·  RTL  ·  FPGA  ·  RISC-V</text>
+  <text x="1135" y="258" text-anchor="end" fill="#91A9B2" fill-opacity="0.65" font-family="JetBrains Mono, Consolas, monospace" font-size="10" letter-spacing="1.4">LEARN / DESIGN / VERIFY / BUILD</text>
+</svg>
