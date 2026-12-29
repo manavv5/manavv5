@@ -1,110 +1,118 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Manav Sharma — ECE at IIIT Nagpur, focused on digital design, Verilog and FPGA" />
-
-  <a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=750&color=00D9FF&center=true&vCenter=true&width=720&lines=Designing+logic%2C+one+bit+at+a+time.;Verilog+%E2%80%A2+Digital+Design+%E2%80%A2+FPGA;From+simulation+to+real+hardware.;Exploring+RTL+design+%26+SoC+verification.">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=750&color=00D9FF&center=true&vCenter=true&width=720&lines=Designing+logic%2C+one+bit+at+a+time.;Verilog+%E2%80%A2+Digital+Design+%E2%80%A2+FPGA;From+simulation+to+real+hardware.;Exploring+RTL+design+%26+SoC+verification." alt="Typing animation: Designing logic, Verilog, FPGA, RTL and SoC verification" />
-  </a>
-
+  <img src="./assets/header.svg" width="100%" alt="Manav Sharma — Electronics and Communication Engineering, digital design, RTL and FPGA" />
+  <br />
   <p>
-    <a href="https://github.com/manavv5"><img src="https://img.shields.io/badge/GitHub-manavv5-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub manavv5" /></a>
-    <a href="https://github.com/manavv5?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Projects-111827?style=for-the-badge&logo=gitbook&logoColor=00D9FF" alt="Explore my projects" /></a>
+    <a href="https://github.com/manavv5?tab=repositories">PROJECTS</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/manav-sharma-08b723374/">LINKEDIN</a>
   </p>
+  <p><i>Designing digital systems. Understanding them down to the bit.</i></p>
 </div>
 
 ---
 
-## `01 / about_me`
+## `01 / profile`
 
-I'm **Manav Sharma**, an Electronics and Communication Engineering undergraduate at **IIIT Nagpur** (Class of 2029), interested in the space where digital hardware meets software.
+I'm **Manav Sharma**, an Electronics and Communication Engineering undergraduate at **IIIT Nagpur** (Class of 2029).
 
-I like understanding how a design moves from **logic → RTL → simulation → hardware**. I'm building my foundations through hands-on digital-design projects and experimenting with an FPGA board—not just collecting tools or badges.
+I'm interested in the boundary between **hardware and software** — especially how digital systems are architected, described in RTL, verified, and brought to life on FPGA hardware.
+
+My current direction is **Digital VLSI, RTL design, FPGA development, and computer architecture**. I enjoy moving between the abstraction and the implementation: from Boolean logic and datapaths to Verilog, simulation, debugging, and board-level behaviour.
 
 ```text
-FOCUS       Digital logic · Verilog · FPGA
+FOCUS       Digital design · RTL · FPGA · Computer architecture
+HDL         Verilog · SystemVerilog (learning)
 HARDWARE    Sipeed Tang Nano 9K
-EXPLORING   RTL design · SoC verification · Embedded systems
-APPROACH    Learn → Build → Simulate → Debug → Document
+LANGUAGES   C · Python · MATLAB
+TOOLBOX     Gowin EDA · Logisim · LTspice · Git
+EXPLORING   RTL verification · RISC-V · SoC design
 ```
 
-## `02 / selected_projects`
+## `02 / selected_work`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 · Tang Nano 9K — 2:1 MUX</h3>
-      <a href="https://github.com/manavv5/tang-nano-9k-2to1-mux"><img src="https://img.shields.io/badge/Verilog-FPGA-00D9FF?style=flat-square&labelColor=111827" alt="Verilog FPGA" /></a>
-      <p>A small RTL design taken beyond simulation and deployed on the Sipeed Tang Nano 9K.</p>
-      <ul><li>Verilog implementation and pin constraints</li><li>Physical-board demonstration</li><li>RTL-to-hardware workflow</li></ul>
-      <a href="https://github.com/manavv5/tang-nano-9k-2to1-mux">View repository ↗</a>
+      <h3>01 · 2:1 MUX on Tang Nano 9K</h3>
+      <sub>VERILOG &nbsp;·&nbsp; FPGA &nbsp;·&nbsp; HARDWARE BRING-UP</sub>
+      <p>A small combinational RTL design taken from source code to a physical FPGA board.</p>
+      <ul>
+        <li>Verilog implementation and pin constraints</li>
+        <li>Gowin project setup and board programming</li>
+        <li>Physical demonstration included in the repository</li>
+      </ul>
+      <a href="https://github.com/manavv5/tang-nano-9k-2to1-mux">Explore repository ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · 4-Bit ALU</h3>
-      <a href="https://github.com/manavv5/4-Bit-ALU"><img src="https://img.shields.io/badge/Digital_Logic-ALU-00D9FF?style=flat-square&labelColor=111827" alt="Digital logic ALU" /></a>
-      <p>A combinational arithmetic logic unit explored in Logisim.</p>
-      <ul><li>Addition and subtraction</li><li>Bitwise AND, OR and XOR</li><li>Datapath and processor-design concepts</li></ul>
-      <a href="https://github.com/manavv5/4-Bit-ALU">View repository ↗</a>
+      <h3>02 · 4-bit ALU</h3>
+      <sub>DIGITAL LOGIC &nbsp;·&nbsp; DATAPATHS</sub>
+      <p>A Logisim-based arithmetic logic unit exploring the building blocks found inside a processor datapath.</p>
+      <ul>
+        <li>Addition and subtraction</li>
+        <li>Bitwise AND, OR, and XOR</li>
+        <li>Operation selection using a 3-bit control input</li>
+      </ul>
+      <a href="https://github.com/manavv5/4-Bit-ALU">Explore repository ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 · 8-Bit LFSR</h3>
-      <a href="https://github.com/manavv5/8_bit-LFSR"><img src="https://img.shields.io/badge/Digital_Design-LFSR-00D9FF?style=flat-square&labelColor=111827" alt="Digital design LFSR" /></a>
-      <p>An 8-bit linear-feedback shift register exploring feedback logic and state evolution.</p>
-      <a href="https://github.com/manavv5/8_bit-LFSR">View repository ↗</a>
+      <h3>03 · Bit Manipulation Toolkit</h3>
+      <sub>C &nbsp;·&nbsp; LOW-LEVEL PROGRAMMING</sub>
+      <p>A small interactive C utility for inspecting and modifying individual bits — useful groundwork for thinking about registers, masks, and hardware-facing software.</p>
+      <ul>
+        <li>Set, clear, toggle, and test bits</li>
+        <li>Binary, decimal, and hexadecimal views</li>
+        <li>Input validation and width-aware handling</li>
+      </ul>
+      <a href="https://github.com/manavv5/c-bit_manipulation_toolkit">Explore repository ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>04 · Full-Wave Bridge Rectifier</h3>
-      <a href="https://github.com/manavv5/LTspice_FullWaveBridgeRectifier"><img src="https://img.shields.io/badge/LTspice-Analog_Simulation-F5A623?style=flat-square&labelColor=111827" alt="LTspice analog simulation" /></a>
-      <p>An LTspice simulation of AC-to-DC conversion with a bridge rectifier and capacitor filter.</p>
-      <ul><li>Transient analysis</li><li>Ripple-voltage calculation and comparison</li></ul>
-      <a href="https://github.com/manavv5/LTspice_FullWaveBridgeRectifier">View repository ↗</a>
+      <h3>04 · Digital & circuit explorations</h3>
+      <sub>LFSR &nbsp;·&nbsp; LTSPICE</sub>
+      <p>Smaller exercises that connect digital state, feedback, and circuit behaviour.</p>
+      <ul>
+        <li>8-bit LFSR — an introductory feedback-register experiment</li>
+        <li>Full-wave bridge rectifier — transient simulation and ripple analysis</li>
+      </ul>
+      <a href="https://github.com/manavv5/8_bit-LFSR">LFSR ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/manavv5/LTspice_FullWaveBridgeRectifier">Rectifier ↗</a>
     </td>
   </tr>
 </table>
 
-## `03 / toolbox`
+## `03 / on_the_workbench`
+
+The next step is to make the designs more complete, testable, and reusable.
+
+| Direction | What I want to build or understand |
+|---|---|
+| **RTL verification** | Self-checking testbenches, corner-case testing, assertions, and disciplined simulation workflows. |
+| **Sequential RTL** | A properly verified asynchronous FIFO, UART, and reusable control/datapath blocks. |
+| **RISC-V & SoC** | Build toward an RV32I processor, then explore pipeline design, memory-mapped interfaces, and SoC integration. |
+| **CRC & sequence logic** | A parameterized CRC engine, deeper LFSR/PRBS experiments, and hardware data-integrity blocks. |
+| **Cryptographic hardware** | Explore how bit-level datapaths and finite-state machines are used in cryptographic primitives and secure hardware. |
+| **ASIC flow** | Gradually learn synthesis, static timing analysis, PPA trade-offs, and the RTL-to-GDSII flow. |
+
+<sub>Note: CRC is an error-detection technique, not encryption. I'm interested in it as a practical digital datapath and as a stepping stone toward understanding security-oriented hardware.</sub>
+
+## `04 / working principles`
+
+```text
+SPECIFY  →  DESIGN  →  SIMULATE  →  VERIFY  →  IMPLEMENT  →  MEASURE
+```
+
+I value small, understandable designs, careful debugging, readable documentation, and evidence that a circuit behaves as intended — not just code that compiles.
+
+## `05 / connect`
+
+Interested in **RTL design, digital VLSI, FPGA systems, RISC-V, and hardware architecture**? I'd be glad to connect, learn, and collaborate.
 
 <div align="center">
-
-**Hardware & design**
-
-![Verilog](https://img.shields.io/badge/Verilog-111827?style=for-the-badge&logo=amd&logoColor=00D9FF)
-![FPGA](https://img.shields.io/badge/FPGA-111827?style=for-the-badge&logo=intel&logoColor=00D9FF)
-![Digital Design](https://img.shields.io/badge/Digital%20Design-111827?style=for-the-badge&logo=cirrusci&logoColor=00D9FF)
-![LTspice](https://img.shields.io/badge/LTspice-111827?style=for-the-badge&logo=analogdevices&logoColor=F5A623)
-
-**Programming & tools**
-
-![C](https://img.shields.io/badge/C-111827?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C%2B%2B-111827?style=for-the-badge&logo=cplusplus&logoColor=659AD2)
-![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB)
-![MATLAB](https://img.shields.io/badge/MATLAB-111827?style=for-the-badge&logo=mathworks&logoColor=F5A623)
-![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032)
-
+  <a href="https://github.com/manavv5"><img src="https://img.shields.io/badge/GitHub-manavv5-17212b?style=flat-square&logo=github&logoColor=c9d1d9" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/manav-sharma-08b723374/"><img src="https://img.shields.io/badge/LinkedIn-Connect-17212b?style=flat-square&logo=linkedin&logoColor=9ecbff" alt="LinkedIn" /></a>
+  <br /><br />
+  <sub><b>Logic is the language. Hardware is the proof.</b></sub>
 </div>
 
-## `04 / what_im_working_towards`
-
-- **RTL fundamentals** — writing clear, synthesizable Verilog and understanding hardware behavior.
-- **Verification habits** — building useful testbenches, checking corner cases and debugging simulations.
-- **FPGA practice** — taking designs from source code onto a real board.
-- **Hardware/software interfaces** — exploring embedded systems and how digital blocks communicate.
-
-## `05 / github_activity`
-
-<div align="center">
-  <img height="165" src="./assets/github-stats.svg" alt="GitHub statistics for manavv5" />
-  <img height="165" src="./assets/top-languages.svg" alt="Most-used languages for manavv5" />
-</div>
-
-![Profile Views](https://komarev.com/ghpvc/?username=manavv5&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS)
-
-## `06 / connect`
-
-I'm always happy to connect with people who enjoy **digital design, FPGA development, embedded systems, and learning by building**.
-
-<div align="center">
-  <a href="https://github.com/manavv5?tab=followers"><img src="https://img.shields.io/badge/Follow_my_work-111827?style=for-the-badge&logo=github&logoColor=white" alt="Follow my work on GitHub" /></a>
-
-  *Think in logic. Build in hardware. Keep iterating.*
-</div>
