@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Manav Sharma — Electronics and Communication Engineering, digital design, RTL and FPGA" />
+  <h1>MANAV SHARMA</h1>
+  <p>ECE UNDERGRADUATE · IIIT NAGPUR · DIGITAL DESIGN · RTL · FPGA · RISC-V</p>
+  <a href="https://github.com/manavv5">
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manavv5&theme=github_dark" alt="Live GitHub profile summary and contribution activity for manavv5" />
+  </a>
   <br />
   <p>
     <a href="https://github.com/manavv5?tab=repositories">PROJECTS</a>
