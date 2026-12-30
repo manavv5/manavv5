@@ -1,9 +1,7 @@
 <div align="center">
   <h1>MANAV SHARMA</h1>
   <p>ECE UNDERGRADUATE · IIIT NAGPUR · DIGITAL DESIGN · RTL · FPGA · RISC-V</p>
-  <a href="https://github.com/manavv5">
-    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manavv5&theme=github_dark" alt="Live GitHub profile summary and contribution activity for manavv5" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=750&color=8ED5CB&center=true&vCenter=true&width=820&height=38&lines=Designing+logic%2C+one+bit+at+a+time.;Verilog+%E2%80%A2+Digital+Design+%E2%80%A2+FPGA;From+simulation+to+real+hardware.;Learn+%E2%86%92+Build+%E2%86%92+Verify+%E2%86%92+Repeat" alt="Animated introduction: digital design, RTL, FPGA, and learning by building" />
   <br />
   <p>
     <a href="https://github.com/manavv5?tab=repositories">PROJECTS</a>
@@ -133,5 +131,13 @@ Interested in **RTL design, digital VLSI, FPGA systems, RISC-V, and hardware arc
   <img src="https://komarev.com/ghpvc/?username=manavv5&label=PROFILE%20VIEWS&color=5B8F88&style=flat-square" alt="Profile views counter; page hits, not unique visitors" />
   <br /><br />
   <sub><b>Logic is the language. Hardware is the proof.</b></sub>
+</div>
+
+## `07 / contribution_graph`
+
+<div align="center">
+  <a href="https://github.com/manavv5">
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=manavv5&theme=github_dark" alt="Live GitHub contribution graph and profile summary for manavv5" />
+  </a>
 </div>
 
