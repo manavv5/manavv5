@@ -107,15 +107,17 @@ I value small, understandable designs, careful debugging, readable documentation
 
 ## `05 / github_telemetry`
 
-A lightweight snapshot of my public GitHub activity. These cards update independently of this README.
+A live view of my public GitHub activity.
 
 <div align="center">
-  <img height="165" src="./assets/github-stats.svg" alt="Automatically refreshed GitHub repository, star, fork, and follower statistics" />
+  <a href="https://github.com/manavv5">
+    <img width="560" src="https://github-stats-extended.vercel.app/api?username=manavv5&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&icon_color=00D9FF&custom_title=GitHub%20Activity" alt="Live GitHub activity statistics for manavv5" />
+  </a>
   <br />
   <img src="https://streak-stats.demolab.com/?user=manavv5&theme=dark&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
-<sub>The repository stats card is regenerated daily by GitHub Actions.</sub>
+<sub>Rendered from public GitHub data. GitHub may cache embedded images briefly.</sub>
 
 ## `06 / connect`
 
