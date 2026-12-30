@@ -105,13 +105,31 @@ SPECIFY  →  DESIGN  →  SIMULATE  →  VERIFY  →  IMPLEMENT  →  MEASURE
 
 I value small, understandable designs, careful debugging, readable documentation, and evidence that a circuit behaves as intended — not just code that compiles.
 
-## `05 / connect`
+## `05 / github_telemetry`
+
+A lightweight snapshot of my public GitHub activity. These cards update independently of this README.
+
+<div align="center">
+  <a href="https://github.com/manavv5">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=manavv5&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark&rank_icon=github&custom_title=GitHub%20Activity" alt="GitHub statistics including public commit activity" />
+  </a>
+  <a href="https://github.com/manavv5?tab=repositories">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manavv5&layout=compact&langs_count=6&hide_border=true&theme=github_dark&card_width=350" alt="Most used languages across public repositories" />
+  </a>
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=manavv5&theme=dark&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+<sub>Language proportions reflect code present in public, non-forked repositories; they are not a measure of proficiency. The stats are a snapshot, not a substitute for reviewing the projects themselves.</sub>
+
+## `06 / connect`
 
 Interested in **RTL design, digital VLSI, FPGA systems, RISC-V, and hardware architecture**? I'd be glad to connect, learn, and collaborate.
 
 <div align="center">
   <a href="https://github.com/manavv5"><img src="https://img.shields.io/badge/GitHub-manavv5-17212b?style=flat-square&logo=github&logoColor=c9d1d9" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/manav-sharma-08b723374/"><img src="https://img.shields.io/badge/LinkedIn-Connect-17212b?style=flat-square&logo=linkedin&logoColor=9ecbff" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=manavv5&label=PROFILE%20VIEWS&color=5B8F88&style=flat-square" alt="Profile views counter; page hits, not unique visitors" />
   <br /><br />
   <sub><b>Logic is the language. Hardware is the proof.</b></sub>
 </div>
