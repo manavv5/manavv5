@@ -110,17 +110,13 @@ I value small, understandable designs, careful debugging, readable documentation
 A lightweight snapshot of my public GitHub activity. These cards update independently of this README.
 
 <div align="center">
-  <a href="https://github.com/manavv5">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=manavv5&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark&rank_icon=github&custom_title=GitHub%20Activity" alt="GitHub statistics including public commit activity" />
-  </a>
-  <a href="https://github.com/manavv5?tab=repositories">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manavv5&layout=compact&langs_count=6&hide_border=true&theme=github_dark&card_width=350" alt="Most used languages across public repositories" />
-  </a>
+  <img height="165" src="./assets/github-stats.svg" alt="Automatically refreshed GitHub repository, star, fork, and follower statistics" />
+  <img height="165" src="./assets/top-languages.svg" alt="Automatically refreshed language distribution across public repositories" />
   <br />
   <img src="https://streak-stats.demolab.com/?user=manavv5&theme=dark&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
-<sub>Language proportions reflect code present in public, non-forked repositories; they are not a measure of proficiency. The stats are a snapshot, not a substitute for reviewing the projects themselves.</sub>
+<sub>The repository and language cards are regenerated daily by GitHub Actions. Language proportions reflect code in public, non-forked repositories; they are not a measure of proficiency.</sub>
 
 ## `06 / connect`
 
